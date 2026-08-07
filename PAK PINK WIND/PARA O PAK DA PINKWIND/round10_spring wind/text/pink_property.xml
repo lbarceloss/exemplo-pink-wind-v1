@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="euc-kr" standalone="yes" ?>
+<round name="sand">
+    <declare count="22">
+        <class name="default" sort="지면">
+            <bound>0.5</bound>
+            <roll>0.5</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <min2>90</min2>
+            <max2>100</max2>
+            <min3>90</min3>
+            <max3>100</max3>
+            <pass>0</pass>
+            <bound_sound>충돌_rough2.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+        </class>
+        <class name="티샷" sort="지면">
+            <bound>0.3</bound>
+            <roll>0.3</roll>
+            <min>100</min>
+            <max>100.0</max>
+            <bound_sound>공_티샷.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>start_point.pet</pet>
+            <textures>
+                <item>s_grass6.dds</item>
+            </textures>
+        </class>
+        <class name="페어웨이" sort="지면">
+            <bound>0.4</bound>
+            <roll>0.2</roll>
+            <min>95.0</min>
+            <max>100.0</max>
+            <bound_sound>공_페어웨이.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>fairway.pet</pet>
+            <textures>
+                <item>s_grass3.dds</item>
+            </textures>
+        </class>
+        <class name="러프" sort="지면">
+            <bound>0.2</bound>
+            <roll>0.42</roll>
+            <min>85</min>
+            <max>95</max>
+            <bound_sound>공_러프.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>s_grass1.dds</item>
+                <item>s_grass3_01.dds</item>
+                <item>s_grass4.dds</item>
+                <item>s_grass4_01.dds</item>
+                <item>s_grass5_01.dds</item>
+                <item>s_grass_ect_01_01.dds</item>
+                <item>s_grass_ect_02.dds</item>
+                <item>s_grass_ect_02_01.dds</item>
+                <item>s_ground5_1.dds</item>
+                <item>s_igrass02_01.dds</item>
+            </textures>
+        </class>
+        <class name="그린" sort="지면">
+            <bound>0.3</bound>
+            <roll>0.18</roll>
+            <min>99</min>
+            <max>100.0</max>
+            <bound_sound>공_그린.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>green.pet</pet>
+            <textures>
+                <item>s_grass2.dds</item>
+            </textures>
+        </class>
+        <class name="벙커" sort="지면">
+            <bound>0.1</bound>
+            <roll>0.6</roll>
+            <min>80</min>
+            <max>85</max>
+            <min2>70</min2>
+            <max2>80</max2>
+            <min3>65</min3>
+            <max3>75</max3>
+            <bound_sound>공_벙커.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>bunker_thin.pet</pet>
+            <textures>
+                <item>s_ground1.dds</item>
+            </textures>
+        </class>
+        <class name="모래사장" sort="지면">
+            <bound>0.2</bound>
+            <roll>0.6</roll>
+            <min>80</min>
+            <max>85</max>
+            <min2>70</min2>
+            <max2>80</max2>
+            <min3>65</min3>
+            <max3>75</max3>
+            <bound_sound>공_모래사장.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>sand.pet</pet>
+        </class>
+        <class name="천" sort="천">
+            <bound>0.1</bound>
+            <roll>0.5</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <bound_sound>공_길.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+        </class>
+        <class name="딱딱한 나무" sort="나무">
+            <bound>0.55</bound>
+            <roll>0.5</roll>
+            <min>100.0</min>
+            <max>100.0</max>
+            <bound_sound>공_딱딱한나무.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>[2#_wind_house07_01.dds</item>
+                <item>[2#wind_cart002.dds</item>
+                <item>]2#s_wind_bigtree006_01.dds</item>
+                <item>s_ground3.dds</item>
+                <item>s_ground3_1.dds</item>
+                <item>s_lake_02.dds</item>
+                <item>s_panlt04_01.dds</item>
+                <item>s_subtree_06.dds</item>
+                <item>s_tree04_b01.dds</item>
+                <item>s_wind_start02.dds</item>
+                <item>wind_bigwind001.dds</item>
+                <item>wind_house01.dds</item>
+                <item>wind_house01_01.dds</item>
+                <item>wind_house02_01.dds</item>
+                <item>wind_house03_01.dds</item>
+                <item>wind_house03_02.dds</item>
+                <item>wind_house05_01.dds</item>
+                <item>wind_house05_02.dds</item>
+                <item>wind_house07_01.dds</item>
+                <item>wind_house07_02.dds</item>
+                <item>wind_house07_03.dds</item>
+                <item>wind_watertank001.dds</item>
+            </textures>
+        </class>
+        <class name="불통과 (야자수)" sort="나뭇잎">
+            <bound>0.05</bound>
+            <roll>0.5</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <pass>1</pass>
+            <bound_sound>공_불통과잎사귀.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>]2#s_subtree_02_01.dds</item>
+            </textures>
+        </class>
+        <class name="통과 (잎사귀 그룹)" sort="나뭇잎">
+            <bound>0.75</bound>
+            <roll>0.5</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <pass>1</pass>
+            <bound_sound>공_통과잎사귀.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>]2#s_plant04.dds</item>
+                <item>]2#s_tree_04_b.dds</item>
+                <item>]2#s_wind_bigtree004_02.dds</item>
+                <item>]2#s_wind_bigtree006.dds</item>
+                <item>]2#s_wind_bigtree006_01_01.dds</item>
+                <item>]2#s_wind_bigtree006_01_02.dds</item>
+                <item>]2#s_wind_bigtree015_(edit).dds</item>
+                <item>]2#s_windbigtree014.dds</item>
+            </textures>
+        </class>
+        <class name="연질 나무" sort="나무">
+            <bound>0.4</bound>
+            <roll>0.5</roll>
+            <min>100.0</min>
+            <max>100.0</max>
+            <bound_sound>공_연질나무.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>[2#_wind_house01_01.dds</item>
+                <item>[2#_wind_house06_01.dds</item>
+                <item>s_windbigtree014.dds</item>
+            </textures>
+        </class>
+        <class name="바위" sort="돌">
+            <bound>0.5</bound>
+            <roll>0.2</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <bound_sound>공_바위.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>ect11b_01.dds</item>
+                <item>ect11b_02.dds</item>
+                <item>wind_bigstone001.dds</item>
+                <item>wind_bigstone002.dds</item>
+            </textures>
+        </class>
+        <class name="길" sort="지면">
+            <bound>0.7</bound>
+            <roll>0.1</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <bound_sound>공_길.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>s_road_01.dds</item>
+            </textures>
+        </class>
+        <class name="절벽" sort="돌">
+            <bound>0.5</bound>
+            <roll>0.2</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <bound_sound>공_절벽.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>s_ground_04.dds</item>
+                <item>s_lake_01.dds</item>
+                <item>s_lake_03.dds</item>
+                <item>s_stream_01.dds</item>
+                <item>s_stream_02.dds</item>
+            </textures>
+        </class>
+        <class name="하이러프" sort="지면">
+            <bound>0.2</bound>
+            <roll>0.42</roll>
+            <min>80</min>
+            <max>85</max>
+            <bound_sound>공_하이러프.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>s_grass5.dds</item>
+                <item>s_grass_ect_01.dds</item>
+            </textures>
+        </class>
+        <class name="풀" sort="나뭇잎">
+            <bound>0.1</bound>
+            <roll>0.5</roll>
+            <min>85</min>
+            <max>90</max>
+            <pass>1</pass>
+            <bound_sound>공_풀.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>]2#s_ect06_a.dds</item>
+                <item>]2#s_ect09_01.dds</item>
+                <item>]2#s_flower_05.dds</item>
+                <item>]2#s_flower_06_02.dds</item>
+                <item>]2#s_subtree_11_02.dds</item>
+                <item>]2#s_tree08.dds</item>
+                <item>]2#s_tree09_02.dds</item>
+                <item>]2#s_wind_bigboosh001.dds</item>
+                <item>]2#s_wind_bigboosh002.dds</item>
+                <item>]2#s_wind_flowers.dds</item>
+                <item>s_tree09_01.dds</item>
+            </textures>
+        </class>
+        <class name="통과천" sort="천">
+            <bound>0.1</bound>
+            <roll>0.5</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <pass>1</pass>
+            <bound_sound>충돌_rough2.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+        </class>
+        <class name="열매" sort="나뭇잎">
+            <bound>0.1</bound>
+            <roll>0.5</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <pass>1</pass>
+            <bound_sound>공_연질나무.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+        </class>
+        <class name="철" sort="지면">
+            <bound>0.6</bound>
+            <roll>0.08</roll>
+            <min>95.0</min>
+            <max>100.0</max>
+            <bound_sound>공_길.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+        </class>
+        <class name="도자기타일" sort="지면">
+            <bound>0.7</bound>
+            <roll>0.2</roll>
+            <min>90</min>
+            <max>95</max>
+            <bound_sound>공_길.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>rought.pet</pet>
+            <textures>
+                <item>s_stoneroad02.dds</item>
+            </textures>
+        </class>
+        <class name="부스터(통과)" sort="지면">
+            <bound>0.7</bound>
+            <roll>0.1</roll>
+            <min>90.0</min>
+            <max>100.0</max>
+            <bound_sound>공_길.wav</bound_sound>
+            <roll_sound>구름_rough.wav</roll_sound>
+            <pet>booster.pet</pet>
+            <textures>
+                <item>+2#_s_wind_booster.dds</item>
+                <item>+2#_s_wind_booster_01.dds</item>
+                <item>+2#_s_wind_booster_02.dds</item>
+            </textures>
+        </class>
+    </declare>
+    <project count="18">
+        <wep name="pink_01.wep">
+            <sunlight>1.0</sunlight>
+            <desc>설명을 달아 주세요</desc>
+        </wep>
+        <wep name="pink_02.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_03.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_04.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_05.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_06.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_07.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_08.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_09.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_10.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_11.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_12.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_13.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_14.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_15.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_16.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_17.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+        <wep name="pink_18.wep">
+            <sunlight>1.0</sunlight>
+        </wep>
+    </project>
+</round>
