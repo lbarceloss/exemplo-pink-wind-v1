@@ -1,4 +1,4 @@
-# PangYa Map Editing Example
+# PangYa Pink Wind Edited
 
 Este projeto é um exemplo prático de como criar e modificar mapas do **PangYa**.
 
