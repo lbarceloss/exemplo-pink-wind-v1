@@ -319,9 +319,9 @@
             <roll_sound>±¸¸§_rough.wav</roll_sound>
             <pet>booster.pet</pet>
             <textures>
-                <item>+2#_s_wind_booster.dds</item>
-                <item>+2#_s_wind_booster_01.dds</item>
-                <item>+2#_s_wind_booster_02.dds</item>
+                <item>+2#_sw_booster.dds</item>
+                <item>+2#_sw_booster_01.dds</item>
+                <item>+2#_sw_booster_02.dds</item>
             </textures>
         </class>
     </declare>
